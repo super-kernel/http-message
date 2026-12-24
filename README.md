@@ -110,7 +110,7 @@ application/json
 
 ## Documentation
 
-The developer documentation covers every stream, uploads, URI normalization, the current-request services, and the error messages: [SuperKernel HTTP Message](https://github.com/super-kernel/.github/blob/main/docs/components/http-message.md).
+The developer documentation covers every stream, uploads, URI normalization, the current-request services, and the error messages: [SuperKernel HTTP Message](https://github.com/super-kernel/.github/blob/main/docs/en/components/http-message.md).
 
 ## License
 

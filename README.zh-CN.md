@@ -110,7 +110,7 @@ application/json
 
 ## 文档
 
-开发者文档介绍了每一种流、上传、URI 规范化、当前请求服务以及错误消息：[SuperKernel HTTP Message](https://github.com/super-kernel/.github/blob/main/docs/components/http-message.zh-CN.md)。
+开发者文档介绍了每一种流、上传、URI 规范化、当前请求服务以及错误消息：[SuperKernel HTTP Message](https://github.com/super-kernel/.github/blob/main/docs/zh-CN/components/http-message.md)。
 
 ## 许可证
 
