@@ -12,6 +12,7 @@ use SuperKernel\HttpMessage\Context\CurrentResponseCall;
 
 use function func_get_args;
 
+/** @internal The container binds it to ResponseInterface; inject that interface instead. */
 #[Provider(PsrResponseInterface::class)]
 final readonly class ResponseProvider implements PsrResponseInterface
 {

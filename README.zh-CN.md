@@ -83,7 +83,7 @@ application/json
 | 名称 | 类别 | 用途 |
 | --- | --- | --- |
 | `SuperKernel\HttpMessage\Request` | 类 | 发出的请求；未提供 `Host` 头时从 URI 推导。 |
-| `SuperKernel\HttpMessage\ServerRequest` | 类 | 接收到的请求，带有服务器、Cookie、查询、上传、解析后的消息体和属性数据。 |
+| `SuperKernel\HttpMessage\ServerRequest` | 类 | 接收到的请求：方法、URI、头部、消息体和协议版本的顺序与 `Request` 相同，其后是服务器、Cookie、查询、上传、解析后的消息体和属性数据。 |
 | `SuperKernel\HttpMessage\Response` | 类 | 响应；未提供原因短语时使用标准原因短语。 |
 | `SuperKernel\HttpMessage\Uri` | 类 | 从字符串解析的 URI。 |
 | `SuperKernel\HttpMessage\Message` | 类 | 请求和响应的抽象基类。 |

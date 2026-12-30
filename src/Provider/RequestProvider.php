@@ -14,6 +14,7 @@ use SuperKernel\HttpMessage\Context\CurrentRequestCall;
 
 use function func_get_args;
 
+/** @internal The container binds it to ServerRequestInterface; inject that interface instead. */
 #[Provider(ServerRequestInterface::class)]
 final readonly class RequestProvider implements ServerRequestInterface
 {

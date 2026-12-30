@@ -85,4 +85,27 @@ final class ServerRequestTest extends TestCase
         $this->expectException(InvalidArgumentException::class);
         $request->withParsedBody('invalid');
     }
+
+    public function testTakesTheRequestArgumentsInTheOrderOfRequestFollowedByTheServerData(): void
+    {
+        $request = new ServerRequest(
+            'POST',
+            '/users',
+            [
+                'Content-Type' => 'application/json',
+            ],
+            '{"id":1}',
+            '2',
+            [
+                'REMOTE_ADDR' => '127.0.0.1',
+            ],
+        );
+
+        self::assertSame('application/json', $request->getHeaderLine('Content-Type'));
+        self::assertSame('{"id":1}', (string) $request->getBody());
+        self::assertSame('2', $request->getProtocolVersion());
+        self::assertSame([
+            'REMOTE_ADDR' => '127.0.0.1',
+        ], $request->getServerParams());
+    }
 }

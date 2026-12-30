@@ -83,7 +83,7 @@ application/json
 | Name | Kind | Purpose |
 | --- | --- | --- |
 | `SuperKernel\HttpMessage\Request` | Class | An outgoing request; derives the `Host` header from the URI when none is given. |
-| `SuperKernel\HttpMessage\ServerRequest` | Class | An incoming request with server, cookie, query, upload, parsed-body, and attribute data. |
+| `SuperKernel\HttpMessage\ServerRequest` | Class | An incoming request: the method, URI, headers, body, and protocol version in `Request`'s order, then server, cookie, query, upload, parsed-body, and attribute data. |
 | `SuperKernel\HttpMessage\Response` | Class | A response; uses the standard reason phrase when none is given. |
 | `SuperKernel\HttpMessage\Uri` | Class | A URI parsed from a string. |
 | `SuperKernel\HttpMessage\Message` | Class | The abstract base of requests and responses. |
