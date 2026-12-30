@@ -38,8 +38,10 @@ class ServerRequest extends Request implements ServerRequestInterface
     private array $attributes;
 
     /**
-     * @param array<string, mixed>                          $serverParams
+     * Takes the method, URI, headers, body, and protocol version in Request's order, then the server data.
+     *
      * @param array<string, string|string[]>                $headers
+     * @param array<string, mixed>                          $serverParams
      * @param array<string, mixed>                          $cookieParams
      * @param array<string, mixed>                          $queryParams
      * @param array<array-key, UploadedFileInterface|array> $uploadedFiles
@@ -50,10 +52,10 @@ class ServerRequest extends Request implements ServerRequestInterface
     public function __construct(
         string                      $method,
         UriInterface|string         $uri,
-        array                       $serverParams = [],
         array                       $headers = [],
         StreamInterface|string|null $body = null,
         string                      $protocolVersion = '1.1',
+        array                       $serverParams = [],
         array                       $cookieParams = [],
         array                       $queryParams = [],
         array                       $uploadedFiles = [],
