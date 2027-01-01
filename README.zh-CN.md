@@ -66,7 +66,7 @@ echo $response->getStatusCode(), ' ', $response->getReasonPhrase(), ' ', $respon
 运行脚本：
 
 ```bash
-php bin/messages.php
+skernel php bin/messages.php
 ```
 
 它会打印：
