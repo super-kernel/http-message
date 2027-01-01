@@ -66,7 +66,7 @@ echo $response->getStatusCode(), ' ', $response->getReasonPhrase(), ' ', $respon
 Run the script:
 
 ```bash
-php bin/messages.php
+skernel php bin/messages.php
 ```
 
 It prints:
